@@ -1,0 +1,289 @@
+/* Font families */
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Righteous', cursive;
+  letter-spacing: 0.5px;
+}
+
+.btn {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+}
+
+.card-title {
+  font-family: 'Righteous', cursive;
+  color: #333;
+}
+
+.navbar-nav .nav-link, .dropdown-item {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+}
+
+/* Section titles styling */
+section h2 {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+section h2:after {
+  content: '';
+  position: absolute;
+  width: 50%;
+  height: 3px;
+  background: linear-gradient(to right, #0d6efd, transparent);
+  bottom: -10px;
+  left: 25%;
+  transition: all 0.3s ease;
+}
+
+section h2:hover:after {
+  width: 100%;
+  left: 0;
+}
+
+/* Home page welcome text */
+#home h2 {
+  font-size: 2.2rem;
+  color: #0d6efd;
+}
+
+#home .lead {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Card image styling */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+/* Responsive card image heights */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 160px;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-img-top {
+    height: 200px;
+  }
+}
+
+/* Card hover effects */
+.card {
+  transition: all 0.3s ease-in-out;
+  border: 1px solid rgba(0,0,0,.125);
+  overflow: hidden;
+  border-radius: 10px !important;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  border-color: #0d6efd;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+.btn-outline-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 10px rgba(13, 110, 253, 0.2);
+}
+
+.btn-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 10px rgba(13, 110, 253, 0.3);
+}
+
+/* Add pulse animation to the play buttons */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.card .btn-outline-primary:hover {
+  animation: pulse 1.5s infinite;
+}
+
+/* Card title hover effect */
+.card-title {
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.card:hover .card-title {
+  color: #0d6efd;
+  transform: scale(1.05);
+}
+
+/* Navbar brand hover effect */
+.navbar-brand {
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+/* Auth modals styling */
+.modal-content {
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+  border-radius: 15px 15px 0 0;
+}
+
+.modal-header .btn-close {
+  transition: transform 0.2s;
+}
+
+.modal-header .btn-close:hover {
+  transform: scale(1.2);
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border-right: none;
+}
+
+.form-control {
+  border-left: none;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none;
+  border-color: #ced4da;
+  border-left: none;
+}
+
+.input-group .input-group-text + .form-control {
+  border-left: none;
+}
+
+.rounded-circle {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Toast notifications */
+.toast {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.toast-header {
+  border-radius: 10px 10px 0 0;
+  border-bottom: none;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Card content styling */
+.card-body {
+  padding: 1.25rem;
+}
+
+.card-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.card-text {
+  color: #6c757d;
+  margin-bottom: 1rem;
+  min-height: 50px;
+}
+
+/* Adding a subtle overlay to images for better text contrast */
+.card {
+  position: relative;
+}
+
+.card-img-top {
+  position: relative;
+}
+
+.card-img-top::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 100%);
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .card-img-top::after {
+  opacity: 0.4;
+}
+
+/* React Countdown Component Styling - Simplified */
+.countdown-container {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.countdown-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.countdown-container h3 {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.countdown-container .alert {
+  font-size: 1.1rem;
+  border-radius: 8px;
+}
+
+.countdown-container button {
+  transition: all 0.3s ease;
+}
